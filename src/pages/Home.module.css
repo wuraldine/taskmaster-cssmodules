@@ -1,0 +1,75 @@
+.container {
+  max-width: 42rem;
+  margin: 2.5rem auto 0;
+  padding: 1.5rem;
+}
+
+.title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Cuadrícula de estadísticas */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.statCard {
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+.statCardBlue {
+  background-color: #dbeafe;
+  border: 1px solid #bfdbfe;
+}
+
+.statCardGreen {
+  background-color: #dcfce7;
+  border: 1px solid #bbf7d0;
+}
+
+.statCardYellow {
+  background-color: #fef9c3;
+  border: 1px solid #fef08a;
+}
+
+.statNumber {
+  font-size: 2.25rem;
+  font-weight: 700;
+}
+
+.statNumberBlue  { color: #2563eb; }
+.statNumberGreen { color: #16a34a; }
+.statNumberYellow { color: #ca8a04; }
+
+.statLabel {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-top: 0.25rem;
+}
+
+.link {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+.link:hover {
+  background-color: #1d4ed8;
+}
